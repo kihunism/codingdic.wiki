@@ -1,4 +1,3 @@
-# Rule
 ### - 개발 환경
 OS: Ubuntu Linux   
 Node -v: v16.13.0   
