@@ -18,5 +18,6 @@ TODO 이미지형식
 
 Name: 문기훈(MoonKihoon)   
 Github: https://www.github.com/kihunism   
+blog: https://velog.io/@codermoon   
 Position: Backend   
 Corp: None
