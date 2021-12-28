@@ -8,3 +8,12 @@ Tech Stack: JS, React, NoSQL
 ### 명명법
 파일: PascalCase   
 변수: camelCase   
+
+### Wireframes
+Tools: miro
+
+### DB scheme
+Tools: TODO
+
+### API Documents
+Tools: TODO
