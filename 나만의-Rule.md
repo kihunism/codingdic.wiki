@@ -11,12 +11,12 @@ Tech Stack: JS, React, NoSQL
 
 ### Wireframes
 Tools: miro   
-https://miro.com/app/board/uXjVOY2KN-4=/
+https://miro.com/
 
 ### DB scheme
-Tools: TODO
-
+Tools: dbdiagram.io   
+https://dbdiagram.io/
 
 ### API Documents
 Tools: gitbook   
-https://app.gitbook.com/s/tFNIrquID3moZUVDlNLK/
+https://app.gitbook.com/
