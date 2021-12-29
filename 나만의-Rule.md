@@ -10,10 +10,13 @@ Tech Stack: JS, React, NoSQL
 변수: camelCase   
 
 ### Wireframes
-Tools: miro
+Tools: miro   
+https://miro.com/app/board/uXjVOY2KN-4=/
 
 ### DB scheme
 Tools: TODO
 
+
 ### API Documents
-Tools: TODO
+Tools: gitbook   
+https://app.gitbook.com/s/tFNIrquID3moZUVDlNLK/
