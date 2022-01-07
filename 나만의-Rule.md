@@ -5,6 +5,10 @@ npm -v: 8.1.0
 Develop Tools: VSCode, Mongoose   
 Tech Stack: JS, React, NoSQL   
 
+### Devlog, Errorlog
+Devlog 제목형식: [Dev log] 0000. 00. 00 (W)   
+Errorlog  제목형식: [Error log] 0000. 00. 00 (W)
+
 ### 명명법
 파일: PascalCase   
 변수: camelCase   
